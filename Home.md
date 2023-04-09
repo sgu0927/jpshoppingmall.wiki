@@ -1,1 +1,2 @@
-Welcome to the jpshoppingmall wiki!
+- [Todo](https://github.com/sgu0927/jpshoppingmall/wiki/Todo-List)
+- [Troubleshooting](https://github.com/sgu0927/jpshoppingmall/wiki/Todo-List)
