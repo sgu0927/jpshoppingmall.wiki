@@ -1,3 +1,22 @@
+## 추가할 컴포넌트
+- 다중 인스턴스 환경을 테스트하기 위해 클라우드 사용이 필요
+    - Docker로 로컬에 다 띄우기엔 너무 느림
+    - 무료 크레딧은 한정적이므로 최대한의 구조를 갖추고 진행
+    - 클라우드의 핵심 중 하나는 사용 비용 절감
+### Load Balancer
+- [ ] HAProxy, Nginx 관련 서치
+### Monitoring
+- [ ] 로그 모니터링, 분석
+- [ ] Kafka 모니터링, 분석
+### 부하 테스트
+
+## 추가할 기능
+### 검색
+- [ ] MySQL의 LIKE문의 성능 확인
+- [ ] 검색 엔진으로 활용할 기술 스택 조사(ElasticSearch 등)
+### 캐시
+- [ ] Cache 정책 수립
+
 ## 추가할 Entity
 - [ ] 회원 등급(BRONZE, SILVER, GOLD)
 - Enum 아닌 테이블로 빼서 업데이트 용이하게
@@ -6,6 +25,7 @@
 - orderItem(주문 상품)과 관계
 - [ ] 리뷰 사진
 - [ ] 적립금
+- [ ] 이벤트
 
 ## 멀티모듈 구조 개선
 ![image](https://user-images.githubusercontent.com/26399303/230787778-fffaaf3e-ee44-453f-b610-0059bd7f03e3.png)
