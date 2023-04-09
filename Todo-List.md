@@ -34,6 +34,10 @@
 - [ ] 알림에 적합한 기술 서치
 ### Batch
 - [ ] Failure 정책 수립, 구현
+#### 프론트(우선순위 하)
+- [ ] 디자인 티몬/쿠팡처럼 개선
+- [ ] css placing 개선
+- [ ] 로고 만들기
 
 ## 멀티모듈 구조 개선
 ![image](https://user-images.githubusercontent.com/26399303/230787778-fffaaf3e-ee44-453f-b610-0059bd7f03e3.png)
