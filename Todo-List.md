@@ -10,13 +10,6 @@
 - [ ] Kafka 모니터링, 분석
 ### 부하 테스트
 
-## 추가할 기능
-### 검색
-- [ ] MySQL의 LIKE문의 성능 확인
-- [ ] 검색 엔진으로 활용할 기술 스택 조사(ElasticSearch 등)
-### 캐시
-- [ ] Cache 정책 수립
-
 ## 추가할 Entity
 - [ ] 회원 등급(BRONZE, SILVER, GOLD)
 - Enum 아닌 테이블로 빼서 업데이트 용이하게
@@ -26,6 +19,21 @@
 - [ ] 리뷰 사진
 - [ ] 적립금
 - [ ] 이벤트
+- [ ] 알림(notification)
+
+## 개선/추가 기능
+### 검색
+- [ ] MySQL의 LIKE문의 성능 확인
+- [ ] 검색 엔진으로 활용할 기술 스택 조사(ElasticSearch 등)
+### 캐시
+- [ ] 캐시 적용 범위 설정
+- [ ] Cache 정책 수립(Evict, Timeout 등)
+- [ ] Session, Cache 서버 분리
+### 알림 기능
+- [ ] 마이페이지 알림 설정 구현
+- [ ] 알림에 적합한 기술 서치
+### Batch
+- [ ] Failure 정책 수립, 구현
 
 ## 멀티모듈 구조 개선
 ![image](https://user-images.githubusercontent.com/26399303/230787778-fffaaf3e-ee44-453f-b610-0059bd7f03e3.png)
@@ -38,3 +46,6 @@
 
 - 참조
     - https://techblog.woowahan.com/2637
+
+## 테스트 코드
+- [ ] 테스트 커버리지 목표 수립
