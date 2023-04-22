@@ -30,8 +30,9 @@
 - [ ] Cache 정책 수립(Evict, Timeout 등)
 - [ ] Session, Cache 서버 분리
 ### 알림 기능
-- [ ] 마이페이지 알림 설정 구현
-- [ ] 알림에 적합한 기술 서치
+- https://github.com/sgu0927/jpshoppingmall/issues/5
+- [ ] 마이페이지 알림 설정 구현 
+- [x] 알림에 적합한 기술 서치
 ### Batch
 - [ ] Failure 정책 수립, 구현
 #### 프론트(우선순위 하)
