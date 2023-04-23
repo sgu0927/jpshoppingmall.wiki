@@ -33,6 +33,10 @@
 - https://github.com/sgu0927/jpshoppingmall/issues/5
 - [ ] 마이페이지 알림 설정 구현 
 - [x] 알림에 적합한 기술 서치
+### Admin 페이지
+- [ ] 모든 Entity CRUD
+- [ ] 서버 모니터링 도구
+- [ ] 권한 설정
 ### Batch
 - [ ] Failure 정책 수립, 구현
 #### 프론트(우선순위 하)
